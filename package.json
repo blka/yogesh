@@ -35,11 +35,11 @@
     ]
   },
   "dependencies": {
-    "express": "4.16.2"
+    "express": "4.22.0"
   },
   "devDependencies": {
-    "@google-cloud/nodejs-repo-tools": "^2.3.5",
-    "ava": "0.25.0",
+    "@google-cloud/nodejs-repo-tools": "^3.3.0",
+    "ava": "8.0.0",
     "supertest": "3.0.0"
   },
   "engines": {
